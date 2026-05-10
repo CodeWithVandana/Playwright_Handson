@@ -1,0 +1,1 @@
+request ==========> {'bookingid': 900, 'booking': {'firstname': 'Natalie', 'lastname': 'Whitehead', 'totalprice': 712, 'depositpaid': False, 'bookingdates': {'checkin': '2026-05-05', 'checkout': '2026-05-10'}, 'additionalneeds': 'sell'}}

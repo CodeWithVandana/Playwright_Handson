@@ -1,0 +1,1 @@
+booking details fetched by names {'firstname': 'John', 'lastname': 'Smith'} ====> <APIResponse url='https://restful-booker.herokuapp.com/booking/?firstname=John&lastname=Smith' status=200 status_text='OK'>

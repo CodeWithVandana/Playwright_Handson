@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1151","test_title[chromium]","Generating_py_allure_reports","2026-05-03","passed","2026-05-03","","test_pytest_html_report","",""
+"","11028","test_orange_title[chromium]","Generating_py_allure_reports","2026-05-03","failed","2026-05-03","","test_pytest_html_report","",""
+"","3083","test_url[chromium]","Generating_py_allure_reports","2026-05-03","passed","2026-05-03","","test_pytest_html_report","",""

@@ -1,0 +1,42 @@
+
+================================================================================
+Sending GET request to: https://fakestoreapi.com/products/1
+================================================================================
+
+Response Status Code: 200
+✓ Status code 200 verified
+
+Validating required keys: ['id', 'title', 'price', 'category', 'description']
+✓ Key 'id' found in response
+✓ Key 'title' found in response
+✓ Key 'price' found in response
+✓ Key 'category' found in response
+✓ Key 'description' found in response
+
+Validating expected values:
+✓ id: 1 (expected: 1)
+✓ price: 109.95 (expected: 109.95)
+✓ category: men's clothing (expected: men's clothing)
+
+================================================================================
+Complete Response Body:
+================================================================================
+{
+  "id": 1,
+  "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+  "price": 109.95,
+  "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+  "category": "men's clothing",
+  "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+  "rating": {
+    "rate": 3.9,
+    "count": 120
+  }
+}
+================================================================================
+
+Additional Response Details:
+✓ Title: Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops
+✓ Description: Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in t...
+
+✓ All assertions passed successfully!
